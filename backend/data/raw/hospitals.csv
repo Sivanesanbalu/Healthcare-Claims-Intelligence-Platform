@@ -1,0 +1,301 @@
+Hospital_ID,Hospital_Name,Hospital_Type,City,State,Beds
+H0001,Aster Medcity,Government,Etawah,Arunachal Pradesh,71
+H0002,Global Hospital,Government,Satara,Uttar Pradesh,862
+H0003,Narayana Health,Teaching,Darbhanga,Gujarat,1260
+H0004,Apollo Hospitals,Government,Cuttack,Manipur,1148
+H0005,Ruby Hall Clinic,Government,Ulhasnagar,Goa,290
+H0006,Manipal Hospital,Government,Gopalpur,Karnataka,968
+H0007,AIIMS,Private,Dindigul,Uttarakhand,117
+H0008,Ruby Hall Clinic,Private,Kurnool,Andhra Pradesh,495
+H0009,Manipal Hospital,Private,Panchkula,Chhattisgarh,1431
+H0010,CMC Vellore,Teaching,Bikaner,Tripura,98
+H0011,Fortis Hospital,Private,Mysore,Karnataka,1334
+H0012,Fortis Hospital,Government,Darbhanga,Tamil Nadu,1482
+H0013,Ruby Hall Clinic,Teaching,Karawal Nagar,Manipur,1098
+H0014,Global Hospital,Government,Rewa,Nagaland,930
+H0015,Fortis Hospital,Private,Durgapur,West Bengal,581
+H0016,Apollo Hospitals,Teaching,Allahabad,Uttarakhand,378
+H0017,SRM Medical College Hospital,Government,Rajahmundry,Maharashtra,271
+H0018,Narayana Health,Government,Pali,West Bengal,819
+H0019,Sri Ramachandra Hospital,Government,Kishanganj,Odisha,283
+H0020,Apollo Hospitals,Multi Specialty,Chennai,Himachal Pradesh,856
+H0021,CMC Vellore,Multi Specialty,Vijayawada,Mizoram,305
+H0022,Global Hospital,Private,Kottayam,Assam,1063
+H0023,Apollo Hospitals,Teaching,Hyderabad,Kerala,331
+H0024,Fortis Hospital,Government,Katni,Maharashtra,977
+H0025,Aster Medcity,Private,New Delhi,Tamil Nadu,1423
+H0026,Aster Medcity,Multi Specialty,Jabalpur,Nagaland,1129
+H0027,Global Hospital,Private,Amritsar,Assam,1181
+H0028,Fortis Hospital,Multi Specialty,Allahabad,Uttar Pradesh,75
+H0029,Aster Medcity,Private,Raebareli,Madhya Pradesh,1071
+H0030,Kauvery Hospital,Private,Amravati,Himachal Pradesh,792
+H0031,SRM Medical College Hospital,Teaching,Tiruppur,Punjab,911
+H0032,Global Hospital,Government,Kolkata,Sikkim,1042
+H0033,Apollo Hospitals,Teaching,Raebareli,Manipur,1145
+H0034,Kauvery Hospital,Private,Malda,West Bengal,1098
+H0035,Global Hospital,Private,Ujjain,Jharkhand,1377
+H0036,Aster Medcity,Teaching,Kochi,Tripura,439
+H0037,Kauvery Hospital,Multi Specialty,Hazaribagh,Gujarat,455
+H0038,Sri Ramachandra Hospital,Multi Specialty,Bhusawal,Tamil Nadu,588
+H0039,CMC Vellore,Teaching,Bettiah,West Bengal,848
+H0040,CMC Vellore,Teaching,Bhimavaram,Uttarakhand,539
+H0041,Apollo Hospitals,Private,Etawah,Haryana,1330
+H0042,CMC Vellore,Teaching,Ulhasnagar,Mizoram,143
+H0043,Global Hospital,Government,Ulhasnagar,Maharashtra,847
+H0044,Manipal Hospital,Government,Alwar,Punjab,731
+H0045,Apollo Hospitals,Teaching,Kurnool,Tamil Nadu,589
+H0046,MIOT International,Teaching,Ongole,Assam,912
+H0047,Aster Medcity,Government,Karawal Nagar,Sikkim,268
+H0048,AIIMS,Multi Specialty,Gulbarga,Arunachal Pradesh,1072
+H0049,Yashoda Hospital,Government,Hosur,Uttar Pradesh,846
+H0050,Global Hospital,Teaching,Bareilly,Odisha,356
+H0051,MIOT International,Multi Specialty,Ballia,Gujarat,116
+H0052,MIOT International,Private,Alappuzha,Kerala,880
+H0053,Narayana Health,Multi Specialty,Jalandhar,Uttarakhand,1298
+H0054,SRM Medical College Hospital,Multi Specialty,Etawah,Sikkim,1269
+H0055,Manipal Hospital,Teaching,Ambala,Maharashtra,582
+H0056,SRM Medical College Hospital,Government,Loni,Uttar Pradesh,267
+H0057,Manipal Hospital,Teaching,Chandigarh,Sikkim,981
+H0058,Fortis Hospital,Private,Serampore,Maharashtra,611
+H0059,Medanta,Private,Bhalswa Jahangir Pur,Arunachal Pradesh,840
+H0060,Medanta,Government,Hazaribagh,Karnataka,1191
+H0061,SRM Medical College Hospital,Private,Karimnagar,Tamil Nadu,813
+H0062,Aster Medcity,Teaching,Nashik,Karnataka,321
+H0063,Sri Ramachandra Hospital,Government,Dehradun,Arunachal Pradesh,1277
+H0064,Apollo Hospitals,Private,Gandhidham,Odisha,711
+H0065,CMC Vellore,Government,Vijayanagaram,Bihar,659
+H0066,Aster Medcity,Private,Yamunanagar,Nagaland,576
+H0067,Kauvery Hospital,Teaching,Mau,Karnataka,666
+H0068,Kauvery Hospital,Private,Kulti,Gujarat,361
+H0069,Aster Medcity,Government,Bhubaneswar,Assam,1037
+H0070,Ruby Hall Clinic,Government,Anand,Uttarakhand,820
+H0071,AIIMS,Government,Nagercoil,Manipur,1151
+H0072,Yashoda Hospital,Teaching,Panipat,Uttar Pradesh,1458
+H0073,Ruby Hall Clinic,Multi Specialty,North Dumdum,Mizoram,323
+H0074,Apollo Hospitals,Teaching,Bhimavaram,Meghalaya,1425
+H0075,Manipal Hospital,Private,Eluru,Gujarat,993
+H0076,Medanta,Teaching,Raebareli,Madhya Pradesh,1430
+H0077,MIOT International,Teaching,Mirzapur,Tripura,1468
+H0078,Kauvery Hospital,Government,Jehanabad,Mizoram,677
+H0079,AIIMS,Teaching,Gurgaon,Punjab,1201
+H0080,Global Hospital,Private,Medininagar,Jharkhand,1191
+H0081,Fortis Hospital,Government,Uluberia,Tamil Nadu,1196
+H0082,Medanta,Private,Begusarai,Tripura,287
+H0083,Sri Ramachandra Hospital,Teaching,Saharsa,Assam,584
+H0084,Aster Medcity,Multi Specialty,Kishanganj,Telangana,809
+H0085,Aster Medcity,Government,Jehanabad,Kerala,954
+H0086,Global Hospital,Multi Specialty,Phusro,West Bengal,398
+H0087,SRM Medical College Hospital,Multi Specialty,Chandrapur,Haryana,212
+H0088,Sri Ramachandra Hospital,Government,Patna,Andhra Pradesh,898
+H0089,Kauvery Hospital,Private,Gandhidham,Nagaland,1255
+H0090,Kauvery Hospital,Teaching,Agartala,Karnataka,1195
+H0091,Ruby Hall Clinic,Teaching,Raurkela Industrial Township,Nagaland,1429
+H0092,Global Hospital,Government,Pallavaram,Maharashtra,1209
+H0093,Fortis Hospital,Government,Ahmedabad,Karnataka,1327
+H0094,AIIMS,Multi Specialty,Rohtak,Himachal Pradesh,444
+H0095,Ruby Hall Clinic,Private,Hospet,Telangana,946
+H0096,SRM Medical College Hospital,Private,Bihar Sharif,Chhattisgarh,197
+H0097,MIOT International,Multi Specialty,Vadodara,Telangana,1261
+H0098,SRM Medical College Hospital,Multi Specialty,Karawal Nagar,Uttarakhand,914
+H0099,CMC Vellore,Multi Specialty,Siliguri,Punjab,1459
+H0100,Apollo Hospitals,Government,Rajahmundry,Nagaland,917
+H0101,Medanta,Government,Jhansi,Maharashtra,984
+H0102,MIOT International,Teaching,Sirsa,Mizoram,102
+H0103,Global Hospital,Multi Specialty,Saharanpur,Punjab,563
+H0104,Sri Ramachandra Hospital,Multi Specialty,Visakhapatnam,Mizoram,1337
+H0105,Manipal Hospital,Government,Jorhat,Telangana,294
+H0106,CMC Vellore,Teaching,Raipur,Odisha,707
+H0107,Global Hospital,Teaching,Sultan Pur Majra,Goa,618
+H0108,Sri Ramachandra Hospital,Multi Specialty,Belgaum,Nagaland,939
+H0109,Fortis Hospital,Government,Chapra,Uttar Pradesh,423
+H0110,Kauvery Hospital,Government,Bhind,Mizoram,1402
+H0111,MIOT International,Multi Specialty,Kirari Suleman Nagar,Meghalaya,1360
+H0112,CMC Vellore,Multi Specialty,Tiruppur,Kerala,317
+H0113,Fortis Hospital,Teaching,Kavali,Rajasthan,1332
+H0114,Fortis Hospital,Government,Tiruchirappalli,Gujarat,734
+H0115,Apollo Hospitals,Government,Saharsa,Madhya Pradesh,169
+H0116,SRM Medical College Hospital,Teaching,Mirzapur,Odisha,1126
+H0117,Sri Ramachandra Hospital,Government,Tiruchirappalli,Chhattisgarh,1003
+H0118,Manipal Hospital,Private,Amroha,Mizoram,418
+H0119,Global Hospital,Private,Visakhapatnam,Tamil Nadu,1378
+H0120,SRM Medical College Hospital,Government,Machilipatnam,Mizoram,340
+H0121,Manipal Hospital,Multi Specialty,Salem,Assam,945
+H0122,Apollo Hospitals,Teaching,Dhule,Bihar,1100
+H0123,Aster Medcity,Teaching,Nashik,Sikkim,289
+H0124,Manipal Hospital,Government,Arrah,Madhya Pradesh,1410
+H0125,Global Hospital,Multi Specialty,Dhanbad,Goa,1149
+H0126,Ruby Hall Clinic,Multi Specialty,Bellary,Goa,1417
+H0127,CMC Vellore,Multi Specialty,Aizawl,Tamil Nadu,1320
+H0128,Narayana Health,Multi Specialty,Guwahati,Punjab,927
+H0129,Manipal Hospital,Multi Specialty,Silchar,Sikkim,723
+H0130,Yashoda Hospital,Teaching,Guntur,Bihar,1471
+H0131,Apollo Hospitals,Government,Gandhidham,Himachal Pradesh,530
+H0132,Fortis Hospital,Multi Specialty,Bathinda,Manipur,389
+H0133,Ruby Hall Clinic,Teaching,Tirupati,Mizoram,90
+H0134,MIOT International,Teaching,Mysore,Mizoram,1385
+H0135,AIIMS,Government,Raebareli,Andhra Pradesh,1310
+H0136,AIIMS,Government,Dibrugarh,Andhra Pradesh,761
+H0137,Medanta,Private,Gudivada,Arunachal Pradesh,896
+H0138,Kauvery Hospital,Private,Asansol,Punjab,1223
+H0139,Kauvery Hospital,Private,Agartala,Goa,912
+H0140,Apollo Hospitals,Private,Chinsurah,Tripura,898
+H0141,Sri Ramachandra Hospital,Government,Ghaziabad,Manipur,801
+H0142,Kauvery Hospital,Government,Parbhani,Uttar Pradesh,1175
+H0143,SRM Medical College Hospital,Teaching,Bidhannagar,Assam,1216
+H0144,Apollo Hospitals,Private,Kulti,Madhya Pradesh,920
+H0145,Narayana Health,Multi Specialty,Guna,Karnataka,1016
+H0146,Yashoda Hospital,Government,Shimoga,Rajasthan,1116
+H0147,AIIMS,Private,Bikaner,Tripura,128
+H0148,Yashoda Hospital,Multi Specialty,Nagaon,Sikkim,1397
+H0149,AIIMS,Government,Guntur,Gujarat,367
+H0150,Apollo Hospitals,Government,Ballia,Manipur,798
+H0151,Narayana Health,Teaching,Muzaffarnagar,Uttarakhand,1012
+H0152,Sri Ramachandra Hospital,Private,Arrah,Odisha,449
+H0153,Yashoda Hospital,Multi Specialty,Korba,Nagaland,1179
+H0154,Apollo Hospitals,Private,Proddatur,Andhra Pradesh,1498
+H0155,SRM Medical College Hospital,Teaching,Medininagar,Bihar,1460
+H0156,SRM Medical College Hospital,Teaching,Serampore,Punjab,217
+H0157,Apollo Hospitals,Multi Specialty,Ongole,Sikkim,1308
+H0158,AIIMS,Multi Specialty,Navi Mumbai,Haryana,1431
+H0159,AIIMS,Multi Specialty,Hubli–Dharwad,Andhra Pradesh,358
+H0160,Ruby Hall Clinic,Multi Specialty,Vasai-Virar,Uttar Pradesh,823
+H0161,Ruby Hall Clinic,Government,Nagpur,Manipur,742
+H0162,Global Hospital,Government,Mehsana,Rajasthan,964
+H0163,Medanta,Government,Tiruppur,Tripura,531
+H0164,Fortis Hospital,Multi Specialty,Noida,Chhattisgarh,829
+H0165,Aster Medcity,Private,Sri Ganganagar,Madhya Pradesh,69
+H0166,Sri Ramachandra Hospital,Private,Akola,Chhattisgarh,744
+H0167,Aster Medcity,Government,Amritsar,Sikkim,353
+H0168,SRM Medical College Hospital,Private,Kottayam,Goa,1009
+H0169,Fortis Hospital,Private,Saharsa,Gujarat,654
+H0170,Narayana Health,Multi Specialty,Karawal Nagar,Karnataka,974
+H0171,Aster Medcity,Private,Ajmer,Karnataka,1423
+H0172,Apollo Hospitals,Teaching,Panchkula,Uttarakhand,1124
+H0173,Aster Medcity,Teaching,Ichalkaranji,Arunachal Pradesh,840
+H0174,Kauvery Hospital,Multi Specialty,Dewas,Gujarat,919
+H0175,Sri Ramachandra Hospital,Teaching,Khammam,Andhra Pradesh,1422
+H0176,Kauvery Hospital,Government,Rajahmundry,Uttarakhand,1413
+H0177,SRM Medical College Hospital,Government,Tirunelveli,Gujarat,1129
+H0178,Narayana Health,Government,Secunderabad,Arunachal Pradesh,1333
+H0179,Ruby Hall Clinic,Government,Muzaffarnagar,Goa,1499
+H0180,Kauvery Hospital,Teaching,Panihati,Karnataka,1366
+H0181,AIIMS,Teaching,Thiruvananthapuram,West Bengal,358
+H0182,CMC Vellore,Government,Rajahmundry,Goa,1453
+H0183,MIOT International,Government,Gwalior,Karnataka,1317
+H0184,Ruby Hall Clinic,Teaching,Hospet,Karnataka,1036
+H0185,Sri Ramachandra Hospital,Multi Specialty,Jalgaon,Punjab,466
+H0186,CMC Vellore,Private,Ramgarh,Odisha,339
+H0187,Yashoda Hospital,Private,Kumbakonam,Arunachal Pradesh,998
+H0188,Manipal Hospital,Government,Bhiwani,Telangana,286
+H0189,Aster Medcity,Private,Narasaraopet,West Bengal,1320
+H0190,Narayana Health,Private,Surat,Assam,237
+H0191,CMC Vellore,Multi Specialty,Guntakal,Nagaland,1461
+H0192,Kauvery Hospital,Multi Specialty,New Delhi,Haryana,1046
+H0193,Manipal Hospital,Teaching,Gwalior,Mizoram,325
+H0194,Manipal Hospital,Private,Bokaro,Nagaland,875
+H0195,SRM Medical College Hospital,Teaching,Bhalswa Jahangir Pur,Meghalaya,798
+H0196,CMC Vellore,Teaching,Etawah,Manipur,546
+H0197,SRM Medical College Hospital,Multi Specialty,Nangloi Jat,Uttar Pradesh,1137
+H0198,Aster Medcity,Private,Sagar,Chhattisgarh,167
+H0199,MIOT International,Private,Bijapur,Chhattisgarh,1390
+H0200,Manipal Hospital,Teaching,Kolhapur,Sikkim,896
+H0201,MIOT International,Private,Suryapet,Maharashtra,639
+H0202,Medanta,Government,Unnao,Maharashtra,619
+H0203,SRM Medical College Hospital,Multi Specialty,Ramagundam,Maharashtra,120
+H0204,Global Hospital,Government,Shimoga,Tripura,837
+H0205,Global Hospital,Teaching,Raurkela Industrial Township,Telangana,1042
+H0206,AIIMS,Teaching,Chapra,Sikkim,625
+H0207,Medanta,Teaching,Dhanbad,Nagaland,256
+H0208,Sri Ramachandra Hospital,Multi Specialty,Phusro,Punjab,1380
+H0209,CMC Vellore,Multi Specialty,Guwahati,Himachal Pradesh,761
+H0210,Manipal Hospital,Private,Bhusawal,Rajasthan,1323
+H0211,CMC Vellore,Government,Rohtak,Mizoram,646
+H0212,Yashoda Hospital,Government,Mirzapur,Manipur,621
+H0213,CMC Vellore,Government,Loni,Haryana,871
+H0214,Ruby Hall Clinic,Government,Tinsukia,Andhra Pradesh,1235
+H0215,Ruby Hall Clinic,Private,Kanpur,Meghalaya,558
+H0216,Manipal Hospital,Government,Bhiwandi,Kerala,1382
+H0217,Medanta,Private,Meerut,Madhya Pradesh,1228
+H0218,Kauvery Hospital,Multi Specialty,Nanded,Meghalaya,104
+H0219,MIOT International,Multi Specialty,Rajahmundry,Andhra Pradesh,545
+H0220,Manipal Hospital,Multi Specialty,Bongaigaon,Madhya Pradesh,1491
+H0221,CMC Vellore,Multi Specialty,Nagercoil,Manipur,829
+H0222,Manipal Hospital,Multi Specialty,Ambala,Jharkhand,246
+H0223,Narayana Health,Teaching,Bidar,Arunachal Pradesh,192
+H0224,Yashoda Hospital,Teaching,Tezpur,Sikkim,803
+H0225,Apollo Hospitals,Government,Sikar,Uttarakhand,961
+H0226,Kauvery Hospital,Multi Specialty,Kharagpur,Andhra Pradesh,1008
+H0227,Medanta,Teaching,Ahmedabad,Punjab,1127
+H0228,Medanta,Teaching,Thane,West Bengal,1065
+H0229,Aster Medcity,Private,Rewa,Kerala,1079
+H0230,AIIMS,Private,South Dumdum,Madhya Pradesh,1047
+H0231,MIOT International,Multi Specialty,Karnal,Arunachal Pradesh,388
+H0232,Global Hospital,Teaching,Tumkur,Andhra Pradesh,1242
+H0233,Aster Medcity,Government,Pondicherry,Arunachal Pradesh,937
+H0234,Sri Ramachandra Hospital,Teaching,Gulbarga,Sikkim,1301
+H0235,Ruby Hall Clinic,Government,Dhanbad,Uttarakhand,768
+H0236,Yashoda Hospital,Private,Bharatpur,Haryana,922
+H0237,Kauvery Hospital,Private,Orai,Jharkhand,1117
+H0238,Kauvery Hospital,Private,Navi Mumbai,Arunachal Pradesh,1082
+H0239,Sri Ramachandra Hospital,Multi Specialty,Kharagpur,Karnataka,1090
+H0240,Manipal Hospital,Teaching,Tiruvottiyur,Tripura,877
+H0241,Narayana Health,Multi Specialty,Tiruchirappalli,Meghalaya,781
+H0242,Aster Medcity,Government,Bhiwani,Haryana,171
+H0243,Yashoda Hospital,Government,Thoothukudi,Odisha,1257
+H0244,Sri Ramachandra Hospital,Private,Jalandhar,Uttar Pradesh,1109
+H0245,Aster Medcity,Teaching,Dhanbad,Nagaland,1077
+H0246,Apollo Hospitals,Teaching,Ludhiana,Bihar,1059
+H0247,MIOT International,Government,Thoothukudi,Punjab,1348
+H0248,Ruby Hall Clinic,Teaching,Bhusawal,Haryana,410
+H0249,Manipal Hospital,Teaching,Avadi,Sikkim,405
+H0250,Global Hospital,Private,Bhilai,Gujarat,1077
+H0251,MIOT International,Teaching,Pondicherry,Telangana,1167
+H0252,Ruby Hall Clinic,Multi Specialty,Surendranagar Dudhrej,Assam,485
+H0253,Kauvery Hospital,Multi Specialty,Farrukhabad,Madhya Pradesh,1061
+H0254,Apollo Hospitals,Government,Kolkata,Andhra Pradesh,785
+H0255,MIOT International,Teaching,Bhalswa Jahangir Pur,Karnataka,1262
+H0256,Global Hospital,Government,Asansol,Chhattisgarh,1130
+H0257,Fortis Hospital,Government,Hapur,Maharashtra,1258
+H0258,Narayana Health,Government,Bangalore,Tamil Nadu,846
+H0259,CMC Vellore,Multi Specialty,Adoni,Rajasthan,1065
+H0260,SRM Medical College Hospital,Private,Buxar,West Bengal,1066
+H0261,CMC Vellore,Teaching,Sri Ganganagar,West Bengal,1174
+H0262,Global Hospital,Private,Ulhasnagar,Jharkhand,923
+H0263,Medanta,Multi Specialty,Howrah,Himachal Pradesh,1302
+H0264,SRM Medical College Hospital,Government,Lucknow,West Bengal,211
+H0265,Medanta,Multi Specialty,Ballia,West Bengal,1212
+H0266,Global Hospital,Multi Specialty,Gopalpur,Tripura,338
+H0267,Medanta,Private,Giridih,Arunachal Pradesh,1004
+H0268,MIOT International,Multi Specialty,Ballia,Bihar,427
+H0269,Ruby Hall Clinic,Government,Chennai,Karnataka,663
+H0270,MIOT International,Private,Chapra,Haryana,244
+H0271,CMC Vellore,Multi Specialty,Srikakulam,Kerala,1253
+H0272,CMC Vellore,Multi Specialty,Maheshtala,Meghalaya,389
+H0273,Apollo Hospitals,Private,Jamshedpur,Sikkim,765
+H0274,AIIMS,Multi Specialty,Jammu,Nagaland,69
+H0275,Kauvery Hospital,Multi Specialty,Jodhpur,Goa,1485
+H0276,Medanta,Multi Specialty,Gandhinagar,Nagaland,476
+H0277,Narayana Health,Private,Kirari Suleman Nagar,Rajasthan,1236
+H0278,Narayana Health,Government,Rourkela,Andhra Pradesh,392
+H0279,Narayana Health,Teaching,Vellore,Andhra Pradesh,1023
+H0280,Ruby Hall Clinic,Government,Suryapet,Tripura,768
+H0281,SRM Medical College Hospital,Private,Raurkela Industrial Township,Sikkim,1291
+H0282,MIOT International,Multi Specialty,Gaya,Manipur,1269
+H0283,Manipal Hospital,Teaching,Jalna,Sikkim,347
+H0284,Medanta,Multi Specialty,Satara,Sikkim,937
+H0285,Global Hospital,Multi Specialty,Kumbakonam,Manipur,878
+H0286,Manipal Hospital,Multi Specialty,Latur,Meghalaya,1443
+H0287,Manipal Hospital,Teaching,Gorakhpur,Odisha,563
+H0288,Kauvery Hospital,Teaching,Anand,Manipur,178
+H0289,AIIMS,Multi Specialty,Cuttack,Bihar,620
+H0290,MIOT International,Private,Loni,Nagaland,97
+H0291,Sri Ramachandra Hospital,Private,Moradabad,Maharashtra,421
+H0292,MIOT International,Government,South Dumdum,Meghalaya,888
+H0293,Aster Medcity,Teaching,Farrukhabad,Meghalaya,880
+H0294,Aster Medcity,Private,Kamarhati,Assam,1395
+H0295,CMC Vellore,Private,Coimbatore,Andhra Pradesh,658
+H0296,Apollo Hospitals,Multi Specialty,Davanagere,Meghalaya,433
+H0297,Yashoda Hospital,Multi Specialty,Bareilly,Gujarat,1206
+H0298,CMC Vellore,Private,Jaunpur,Andhra Pradesh,844
+H0299,Aster Medcity,Private,Solapur,Assam,934
+H0300,MIOT International,Teaching,Amritsar,Jharkhand,1295

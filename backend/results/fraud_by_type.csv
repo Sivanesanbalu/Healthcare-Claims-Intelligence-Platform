@@ -1,0 +1,5 @@
+fraud_type,fraud_claims,fraud_amount
+Duplicate Claim,1933,103011056.0
+Fraud Provider,1249,75446774.0
+Inflated Claim,1002,422237368.0
+Frequent Patient,497,32702315.0

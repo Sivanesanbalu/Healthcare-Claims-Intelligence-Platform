@@ -1,0 +1,301 @@
+hospital_id,hospital_name,hospital_type,city,state,total_claims,total_claim_amount,avg_claim,avg_paid,fraud_claims,fraud_percentage,risk_score,risk_category
+H0090,Kauvery Hospital,Teaching,Agartala,Karnataka,371,30337598.0,81772.5,53944.8,18,4.85,31.3,Low
+H0269,Ruby Hall Clinic,Government,Chennai,Karnataka,343,30152740.0,87908.86,67490.92,14,4.08,32.86,Low
+H0207,Medanta,Teaching,Dhanbad,Nagaland,363,29997215.0,82636.96,53649.88,19,5.23,31.86,Low
+H0139,Kauvery Hospital,Private,Agartala,Goa,361,29441656.0,81555.83,55849.17,21,5.82,31.91,Low
+H0032,Global Hospital,Government,Kolkata,Sikkim,342,29287721.0,85636.61,59628.9,21,6.14,33.52,Low
+H0228,Medanta,Teaching,Thane,West Bengal,335,29065645.0,86763.12,55362.72,13,3.88,32.33,Low
+H0071,AIIMS,Government,Nagercoil,Manipur,335,29003944.0,86578.94,59948.49,18,5.37,33.31,Low
+H0008,Ruby Hall Clinic,Private,Kurnool,Andhra Pradesh,342,28686010.0,83877.22,56973.01,20,5.85,32.72,Low
+H0024,Fortis Hospital,Government,Katni,Maharashtra,321,27443332.0,85493.25,54606.17,14,4.36,32.23,Low
+H0134,MIOT International,Teaching,Mysore,Mizoram,321,26763834.0,83376.43,53551.57,14,4.36,31.51,Low
+H0183,MIOT International,Government,Gwalior,Karnataka,344,26615107.0,77369.5,52793.85,14,4.07,29.25,Low
+H0041,Apollo Hospitals,Private,Etawah,Haryana,388,26529051.0,68373.84,48722.83,15,3.87,26.04,Low
+H0191,CMC Vellore,Multi Specialty,Guntakal,Nagaland,348,26461917.0,76039.99,52547.36,17,4.89,29.37,Low
+H0033,Apollo Hospitals,Teaching,Raebareli,Manipur,320,25917034.0,80990.73,53899.65,16,5.0,31.14,Low
+H0181,AIIMS,Teaching,Thiruvananthapuram,West Bengal,366,25847279.0,70620.98,53934.04,18,4.92,27.54,Low
+H0019,Sri Ramachandra Hospital,Government,Kishanganj,Odisha,364,25791014.0,70854.43,50706.36,17,4.67,27.45,Low
+H0248,Ruby Hall Clinic,Teaching,Bhusawal,Haryana,353,25553614.0,72389.84,55425.47,12,3.4,27.08,Low
+H0296,Apollo Hospitals,Multi Specialty,Davanagere,Meghalaya,373,25143210.0,67408.07,48256.4,24,6.43,27.5,Low
+H0126,Ruby Hall Clinic,Multi Specialty,Bellary,Goa,371,24890840.0,67091.21,56911.63,15,4.04,25.72,Low
+H0249,Manipal Hospital,Teaching,Avadi,Sikkim,319,24644612.0,77255.84,53609.43,16,5.02,29.88,Low
+H0216,Manipal Hospital,Government,Bhiwandi,Kerala,344,24574817.0,71438.42,49514.6,15,4.36,27.43,Low
+H0149,AIIMS,Government,Guntur,Gujarat,368,24566086.0,66755.67,42122.01,16,4.35,25.83,Low
+H0011,Fortis Hospital,Private,Mysore,Karnataka,355,24556615.0,69173.56,50323.73,24,6.76,28.34,Low
+H0093,Fortis Hospital,Government,Ahmedabad,Karnataka,357,24485346.0,68586.4,58754.76,14,3.92,26.15,Low
+H0165,Aster Medcity,Private,Sri Ganganagar,Madhya Pradesh,362,24407598.0,67424.3,48634.15,13,3.59,25.52,Low
+H0027,Global Hospital,Private,Amritsar,Assam,320,24350900.0,76096.56,58065.07,19,5.94,30.13,Low
+H0285,Global Hospital,Multi Specialty,Kumbakonam,Manipur,349,24348790.0,69767.31,50438.65,16,4.58,27.01,Low
+H0299,Aster Medcity,Private,Solapur,Assam,379,24346686.0,64239.28,53037.16,20,5.28,25.62,Low
+H0061,SRM Medical College Hospital,Private,Karimnagar,Tamil Nadu,388,24112044.0,62144.44,51960.85,26,6.7,25.9,Low
+H0214,Ruby Hall Clinic,Government,Tinsukia,Andhra Pradesh,331,23952761.0,72364.84,55173.2,24,7.25,29.77,Low
+H0088,Sri Ramachandra Hospital,Government,Patna,Andhra Pradesh,353,23914661.0,67746.92,52805.33,19,5.38,26.89,Low
+H0078,Kauvery Hospital,Government,Jehanabad,Mizoram,345,23867834.0,69182.13,58540.06,12,3.48,26.05,Low
+H0224,Yashoda Hospital,Teaching,Tezpur,Sikkim,352,23781536.0,67561.18,47951.06,17,4.83,26.44,Low
+H0288,Kauvery Hospital,Teaching,Anand,Manipur,339,23725391.0,69986.4,51376.88,13,3.83,26.56,Low
+H0120,SRM Medical College Hospital,Government,Machilipatnam,Mizoram,341,23717024.0,69551.39,58130.5,17,4.99,27.23,Low
+H0113,Fortis Hospital,Teaching,Kavali,Rajasthan,364,23687877.0,65076.59,52235.39,24,6.59,26.82,Low
+H0168,SRM Medical College Hospital,Private,Kottayam,Goa,331,23584138.0,71251.17,55898.48,22,6.65,28.97,Low
+H0174,Kauvery Hospital,Multi Specialty,Dewas,Gujarat,367,23459888.0,63923.4,52350.07,20,5.45,25.63,Low
+H0100,Apollo Hospitals,Government,Rajahmundry,Nagaland,370,23448568.0,63374.51,46269.2,15,4.05,24.46,Low
+H0157,Apollo Hospitals,Multi Specialty,Ongole,Sikkim,365,23437190.0,64211.48,42458.89,18,4.93,25.36,Low
+H0042,CMC Vellore,Teaching,Ulhasnagar,Mizoram,373,23387471.0,62700.99,41895.98,28,7.51,26.65,Low
+H0180,Kauvery Hospital,Teaching,Panihati,Karnataka,313,23311771.0,74478.5,58761.9,17,5.43,29.22,Low
+H0087,SRM Medical College Hospital,Multi Specialty,Chandrapur,Haryana,333,23297724.0,69963.14,59468.54,15,4.5,27.03,Low
+H0118,Manipal Hospital,Private,Amroha,Mizoram,369,23231656.0,62958.42,52861.69,19,5.15,25.09,Low
+H0210,Manipal Hospital,Private,Bhusawal,Rajasthan,365,23208708.0,63585.5,50397.69,19,5.21,25.35,Low
+H0291,Sri Ramachandra Hospital,Private,Moradabad,Maharashtra,337,23192253.0,68819.74,50031.0,16,4.75,26.81,Low
+H0256,Global Hospital,Government,Asansol,Chhattisgarh,364,23087875.0,63428.23,47868.99,15,4.12,24.53,Low
+H0057,Manipal Hospital,Teaching,Chandigarh,Sikkim,346,23073877.0,66687.51,55065.22,13,3.76,25.39,Low
+H0237,Kauvery Hospital,Private,Orai,Jharkhand,357,22959208.0,64311.51,46566.55,16,4.48,25.08,Low
+H0280,Ruby Hall Clinic,Government,Suryapet,Tripura,356,22914598.0,64366.85,49030.84,27,7.58,27.27,Low
+H0135,AIIMS,Government,Raebareli,Andhra Pradesh,333,22905303.0,68784.69,54975.56,18,5.41,27.26,Low
+H0136,AIIMS,Government,Dibrugarh,Andhra Pradesh,332,22811023.0,68707.9,43099.25,16,4.82,26.82,Low
+H0163,Medanta,Government,Tiruppur,Tripura,353,22807797.0,64611.32,49767.55,14,3.97,24.83,Low
+H0281,SRM Medical College Hospital,Private,Raurkela Industrial Township,Sikkim,319,22692693.0,71136.97,54065.05,16,5.02,27.79,Low
+H0282,MIOT International,Multi Specialty,Gaya,Manipur,354,22567718.0,63750.62,53151.91,15,4.24,24.72,Low
+H0225,Apollo Hospitals,Government,Sikar,Uttarakhand,353,22534082.0,63835.93,49694.65,23,6.52,26.35,Low
+H0002,Global Hospital,Government,Satara,Uttar Pradesh,370,22494108.0,60794.89,47843.42,18,4.86,24.15,Low
+H0096,SRM Medical College Hospital,Private,Bihar Sharif,Chhattisgarh,337,22453503.0,66627.61,45457.88,23,6.82,27.51,Low
+H0022,Global Hospital,Private,Kottayam,Assam,371,22451061.0,60514.99,50052.19,18,4.85,24.05,Low
+H0259,CMC Vellore,Multi Specialty,Adoni,Rajasthan,354,22330186.0,63079.62,52908.64,25,7.06,26.47,Low
+H0227,Medanta,Teaching,Ahmedabad,Punjab,338,22313834.0,66017.26,55498.77,20,5.92,26.67,Low
+H0247,MIOT International,Government,Thoothukudi,Punjab,340,22302215.0,65594.75,56323.69,12,3.53,24.86,Low
+H0272,CMC Vellore,Multi Specialty,Maheshtala,Meghalaya,335,22296928.0,66557.99,56008.05,19,5.67,26.68,Low
+H0153,Yashoda Hospital,Multi Specialty,Korba,Nagaland,329,22251333.0,67633.23,50380.28,16,4.86,26.48,Low
+H0297,Yashoda Hospital,Multi Specialty,Bareilly,Gujarat,349,22191767.0,63586.72,53120.36,15,4.3,24.71,Low
+H0283,Manipal Hospital,Teaching,Jalna,Sikkim,336,22188172.0,66036.23,52994.57,18,5.36,26.29,Low
+H0040,CMC Vellore,Teaching,Bhimavaram,Uttarakhand,351,22188100.0,63213.96,52149.8,19,5.41,25.36,Low
+H0131,Apollo Hospitals,Government,Gandhidham,Himachal Pradesh,344,22164138.0,64430.63,51385.8,12,3.49,24.43,Low
+H0261,CMC Vellore,Teaching,Sri Ganganagar,West Bengal,322,22135491.0,68743.76,55864.13,11,3.42,25.85,Low
+H0245,Aster Medcity,Teaching,Dhanbad,Nagaland,357,22108897.0,61929.68,50213.72,19,5.32,24.86,Low
+H0099,CMC Vellore,Multi Specialty,Siliguri,Punjab,343,22089803.0,64401.76,52123.37,17,4.96,25.45,Low
+H0029,Aster Medcity,Private,Raebareli,Madhya Pradesh,330,22052611.0,66826.09,55629.98,17,5.15,26.41,Low
+H0271,CMC Vellore,Multi Specialty,Srikakulam,Kerala,330,22026663.0,66747.46,43795.68,19,5.76,26.81,Low
+H0241,Narayana Health,Multi Specialty,Tiruchirappalli,Meghalaya,358,21982126.0,61402.59,52454.12,12,3.35,23.3,Low
+H0060,Medanta,Government,Hazaribagh,Karnataka,362,21931761.0,60584.98,51058.81,12,3.31,22.99,Low
+H0208,Sri Ramachandra Hospital,Multi Specialty,Phusro,Punjab,357,21892044.0,61322.25,52842.78,13,3.64,23.47,Low
+H0037,Kauvery Hospital,Multi Specialty,Hazaribagh,Gujarat,353,21883135.0,61991.88,42181.42,20,5.67,25.12,Low
+H0065,CMC Vellore,Government,Vijayanagaram,Bihar,355,21850552.0,61550.85,51715.84,15,4.23,23.97,Low
+H0222,Manipal Hospital,Multi Specialty,Ambala,Jharkhand,349,21844249.0,62590.97,46163.27,22,6.3,25.77,Low
+H0284,Medanta,Multi Specialty,Satara,Sikkim,351,21801842.0,62113.51,48882.22,18,5.13,24.79,Low
+H0170,Narayana Health,Multi Specialty,Karawal Nagar,Karnataka,368,21760968.0,59133.07,46741.27,13,3.53,22.65,Low
+H0116,SRM Medical College Hospital,Teaching,Mirzapur,Odisha,344,21707050.0,63101.89,49616.12,10,2.91,23.57,Low
+H0073,Ruby Hall Clinic,Multi Specialty,North Dumdum,Mizoram,344,21702320.0,63088.14,48817.92,17,4.94,24.99,Low
+H0290,MIOT International,Private,Loni,Nagaland,360,21687783.0,60243.84,47183.53,11,3.06,22.7,Low
+H0133,Ruby Hall Clinic,Teaching,Tirupati,Mizoram,324,21622682.0,66736.67,54961.41,16,4.94,26.23,Low
+H0213,CMC Vellore,Government,Loni,Haryana,343,21596901.0,62964.73,52404.32,10,2.92,23.53,Low
+H0092,Global Hospital,Government,Pallavaram,Maharashtra,341,21582202.0,63290.91,46572.17,13,3.81,24.27,Low
+H0194,Manipal Hospital,Private,Bokaro,Nagaland,350,21534977.0,61528.51,51828.26,14,4.0,23.8,Low
+H0176,Kauvery Hospital,Government,Rajahmundry,Uttarakhand,350,21491391.0,61403.97,46374.29,17,4.86,24.36,Low
+H0188,Manipal Hospital,Government,Bhiwani,Telangana,346,21479813.0,62080.38,52485.35,12,3.47,23.61,Low
+H0128,Narayana Health,Multi Specialty,Guwahati,Punjab,368,21412254.0,58185.47,43966.16,22,5.98,24.04,Low
+H0056,SRM Medical College Hospital,Government,Loni,Uttar Pradesh,330,21409477.0,64877.2,51186.62,14,4.24,25.11,Low
+H0295,CMC Vellore,Private,Coimbatore,Andhra Pradesh,317,21361641.0,67386.88,49796.62,17,5.36,26.75,Low
+H0007,AIIMS,Private,Dindigul,Uttarakhand,348,21353108.0,61359.51,52523.35,15,4.31,23.96,Low
+H0219,MIOT International,Multi Specialty,Rajahmundry,Andhra Pradesh,340,21294975.0,62632.28,44652.41,18,5.29,25.08,Low
+H0279,Narayana Health,Teaching,Vellore,Andhra Pradesh,346,21293427.0,61541.7,51731.65,15,4.34,24.04,Low
+H0195,SRM Medical College Hospital,Teaching,Bhalswa Jahangir Pur,Meghalaya,340,21283485.0,62598.49,51115.28,22,6.47,25.89,Low
+H0095,Ruby Hall Clinic,Private,Hospet,Telangana,340,21277533.0,62580.98,50419.67,18,5.29,25.06,Low
+H0048,AIIMS,Multi Specialty,Gulbarga,Arunachal Pradesh,357,21252863.0,59531.83,49382.24,18,5.04,23.84,Low
+H0287,Manipal Hospital,Teaching,Gorakhpur,Odisha,322,21252700.0,66002.17,51534.96,12,3.73,25.14,Low
+H0217,Medanta,Private,Meerut,Madhya Pradesh,357,21247946.0,59518.06,49623.44,16,4.48,23.45,Low
+H0286,Manipal Hospital,Multi Specialty,Latur,Meghalaya,362,21205150.0,58577.76,45067.91,12,3.31,22.31,Low
+H0070,Ruby Hall Clinic,Government,Anand,Uttarakhand,339,21196684.0,62527.09,48969.88,20,5.9,25.47,Low
+H0211,CMC Vellore,Government,Rohtak,Mizoram,327,21160679.0,64711.56,56608.93,14,4.28,25.08,Low
+H0125,Global Hospital,Multi Specialty,Dhanbad,Goa,333,21135476.0,63469.9,48763.51,12,3.6,24.18,Low
+H0229,Aster Medcity,Private,Rewa,Kerala,340,21114214.0,62100.63,47116.47,12,3.53,23.66,Low
+H0267,Medanta,Private,Giridih,Arunachal Pradesh,369,21109597.0,57207.58,44655.45,19,5.15,23.13,Low
+H0205,Global Hospital,Teaching,Raurkela Industrial Township,Telangana,352,21064514.0,59842.37,50766.45,19,5.4,24.2,Low
+H0300,MIOT International,Teaching,Amritsar,Jharkhand,348,21062762.0,60525.18,45844.69,17,4.89,24.08,Low
+H0115,Apollo Hospitals,Government,Saharsa,Madhya Pradesh,371,21040759.0,56713.64,43278.96,18,4.85,22.75,Low
+H0086,Global Hospital,Multi Specialty,Phusro,West Bengal,344,21039519.0,61161.39,52091.63,11,3.2,23.11,Low
+H0123,Aster Medcity,Teaching,Nashik,Sikkim,351,21039055.0,59940.33,47085.91,13,3.7,23.05,Low
+H0009,Manipal Hospital,Private,Panchkula,Chhattisgarh,353,21010289.0,59519.23,45664.44,22,6.23,24.67,Low
+H0114,Fortis Hospital,Government,Tiruchirappalli,Gujarat,375,21006828.0,56018.21,41732.41,23,6.13,23.41,Low
+H0124,Manipal Hospital,Government,Arrah,Madhya Pradesh,362,20990720.0,57985.41,46753.6,19,5.25,23.46,Low
+H0270,MIOT International,Private,Chapra,Haryana,358,20987463.0,58624.2,45456.29,14,3.91,22.74,Low
+H0058,Fortis Hospital,Private,Serampore,Maharashtra,339,20970066.0,61858.6,52189.37,15,4.42,24.2,Low
+H0189,Aster Medcity,Private,Narasaraopet,West Bengal,307,20960844.0,68276.36,55435.74,19,6.19,27.63,Low
+H0031,SRM Medical College Hospital,Teaching,Tiruppur,Punjab,322,20896770.0,64896.8,54845.77,10,3.11,24.32,Low
+H0242,Aster Medcity,Government,Bhiwani,Haryana,367,20838959.0,56781.9,48712.23,17,4.63,22.62,Low
+H0234,Sri Ramachandra Hospital,Teaching,Gulbarga,Sikkim,310,20804176.0,67110.25,56473.64,12,3.87,25.61,Low
+H0050,Global Hospital,Teaching,Bareilly,Odisha,336,20764737.0,61799.81,52663.52,17,5.06,24.63,Low
+H0067,Kauvery Hospital,Teaching,Mau,Karnataka,314,20742520.0,66058.98,49330.13,11,3.5,24.99,Low
+H0151,Narayana Health,Teaching,Muzaffarnagar,Uttarakhand,360,20738502.0,57606.95,39930.0,17,4.72,22.96,Low
+H0145,Narayana Health,Multi Specialty,Guna,Karnataka,337,20732429.0,61520.56,46812.61,13,3.86,23.7,Low
+H0257,Fortis Hospital,Government,Hapur,Maharashtra,324,20704330.0,63902.25,53800.14,19,5.86,25.91,Low
+H0198,Aster Medcity,Private,Sagar,Chhattisgarh,355,20651089.0,58172.08,49551.86,14,3.94,22.61,Low
+H0240,Manipal Hospital,Teaching,Tiruvottiyur,Tripura,310,20624377.0,66530.25,50888.77,15,4.84,26.09,Low
+H0103,Global Hospital,Multi Specialty,Saharanpur,Punjab,353,20613004.0,58393.78,48538.99,21,5.95,24.09,Low
+H0293,Aster Medcity,Teaching,Farrukhabad,Meghalaya,329,20592696.0,62591.78,53410.61,7,2.13,22.85,Low
+H0079,AIIMS,Teaching,Gurgaon,Punjab,327,20589705.0,62965.46,52660.91,16,4.89,24.91,Low
+H0069,Aster Medcity,Government,Bhubaneswar,Assam,365,20570652.0,56357.95,43990.5,14,3.84,21.92,Low
+H0185,Sri Ramachandra Hospital,Multi Specialty,Jalgaon,Punjab,316,20559568.0,65061.92,54148.02,13,4.11,25.08,Low
+H0140,Apollo Hospitals,Private,Chinsurah,Tripura,352,20555733.0,58396.97,48885.27,15,4.26,22.91,Low
+H0190,Narayana Health,Private,Surat,Assam,327,20541576.0,62818.28,53993.48,12,3.67,24.01,Low
+H0258,Narayana Health,Government,Bangalore,Tamil Nadu,357,20534307.0,57519.07,49145.64,22,6.16,23.94,Low
+H0094,AIIMS,Multi Specialty,Rohtak,Himachal Pradesh,344,20514452.0,59635.03,48595.68,19,5.52,24.22,Low
+H0085,Aster Medcity,Government,Jehanabad,Kerala,313,20473226.0,65409.67,48713.26,19,6.07,26.57,Low
+H0028,Fortis Hospital,Multi Specialty,Allahabad,Uttar Pradesh,365,20442628.0,56007.2,46382.08,10,2.74,21.03,Low
+H0051,MIOT International,Multi Specialty,Ballia,Gujarat,338,20428955.0,60440.7,49827.21,22,6.51,25.18,Low
+H0081,Fortis Hospital,Government,Uluberia,Tamil Nadu,370,20386957.0,55099.88,46377.71,13,3.51,21.26,Low
+H0166,Sri Ramachandra Hospital,Private,Akola,Chhattisgarh,327,20362954.0,62272.03,50685.37,15,4.59,24.46,Low
+H0196,CMC Vellore,Teaching,Etawah,Manipur,333,20294287.0,60943.8,51168.27,13,3.9,23.53,Low
+H0206,AIIMS,Teaching,Chapra,Sikkim,304,20278029.0,66704.04,55510.19,11,3.62,25.3,Low
+H0156,SRM Medical College Hospital,Teaching,Serampore,Punjab,328,20272411.0,61806.13,44154.38,15,4.57,24.29,Low
+H0053,Narayana Health,Multi Specialty,Jalandhar,Uttarakhand,346,20255203.0,58541.05,48703.7,10,2.89,22.0,Low
+H0043,Global Hospital,Government,Ulhasnagar,Maharashtra,342,20237890.0,59175.12,49886.52,14,4.09,23.06,Low
+H0045,Apollo Hospitals,Teaching,Kurnool,Tamil Nadu,341,20236599.0,59344.87,49888.67,14,4.11,23.13,Low
+H0226,Kauvery Hospital,Multi Specialty,Kharagpur,Andhra Pradesh,329,20179440.0,61335.68,47776.55,13,3.95,23.7,Low
+H0221,CMC Vellore,Multi Specialty,Nagercoil,Manipur,329,20152315.0,61253.24,46956.32,17,5.17,24.52,Low
+H0112,CMC Vellore,Multi Specialty,Tiruppur,Kerala,344,20139279.0,58544.42,48028.97,16,4.65,23.23,Low
+H0178,Narayana Health,Government,Secunderabad,Arunachal Pradesh,339,20137485.0,59402.61,48691.51,14,4.13,23.16,Low
+H0172,Apollo Hospitals,Teaching,Panchkula,Uttarakhand,316,20115651.0,63657.12,49114.02,19,6.01,25.93,Low
+H0232,Global Hospital,Teaching,Tumkur,Andhra Pradesh,332,20096756.0,60532.4,45229.85,19,5.72,24.66,Low
+H0160,Ruby Hall Clinic,Multi Specialty,Vasai-Virar,Uttar Pradesh,334,20065456.0,60076.22,50905.12,17,5.09,24.06,Low
+H0132,Fortis Hospital,Multi Specialty,Bathinda,Manipur,330,20001909.0,60611.85,45419.42,10,3.03,22.81,Low
+H0046,MIOT International,Teaching,Ongole,Assam,359,19986458.0,55672.58,46765.69,8,2.23,20.56,Low
+H0026,Aster Medcity,Multi Specialty,Jabalpur,Nagaland,334,19976583.0,59810.13,48635.19,15,4.49,23.55,Low
+H0146,Yashoda Hospital,Government,Shimoga,Rajasthan,347,19957290.0,57513.8,47439.5,12,3.46,22.05,Low
+H0223,Narayana Health,Teaching,Bidar,Arunachal Pradesh,328,19953027.0,60832.4,44839.49,16,4.88,24.18,Low
+H0052,MIOT International,Private,Alappuzha,Kerala,333,19899377.0,59757.89,48883.43,12,3.6,22.91,Low
+H0199,MIOT International,Private,Bijapur,Chhattisgarh,341,19863385.0,58250.4,42295.23,20,5.87,23.99,Low
+H0068,Kauvery Hospital,Private,Kulti,Gujarat,326,19857656.0,60913.06,51734.95,14,4.29,23.79,Low
+H0076,Medanta,Teaching,Raebareli,Madhya Pradesh,337,19808515.0,58778.98,48255.29,21,6.23,24.42,Low
+H0289,AIIMS,Multi Specialty,Cuttack,Bihar,338,19807667.0,58602.57,49995.96,12,3.55,22.48,Low
+H0102,MIOT International,Teaching,Sirsa,Mizoram,339,19800384.0,58408.21,46914.52,18,5.31,23.65,Low
+H0025,Aster Medcity,Private,New Delhi,Tamil Nadu,351,19790706.0,56383.78,46992.28,23,6.55,23.83,Low
+H0018,Narayana Health,Government,Pali,West Bengal,364,19749484.0,54256.82,38351.42,21,5.77,22.55,Low
+H0201,MIOT International,Private,Suryapet,Maharashtra,317,19651949.0,61993.53,50708.58,8,2.52,22.92,Low
+H0203,SRM Medical College Hospital,Multi Specialty,Ramagundam,Maharashtra,382,19635956.0,51403.03,43650.22,14,3.66,20.1,Low
+H0246,Apollo Hospitals,Teaching,Ludhiana,Bihar,340,19619675.0,57704.93,48745.02,9,2.65,21.55,Low
+H0110,Kauvery Hospital,Government,Bhind,Mizoram,348,19613889.0,56361.75,45965.96,15,4.31,22.25,Low
+H0274,AIIMS,Multi Specialty,Jammu,Nagaland,350,19589686.0,55970.53,46058.49,13,3.71,21.7,Low
+H0072,Yashoda Hospital,Teaching,Panipat,Uttar Pradesh,350,19554642.0,55870.41,48247.65,19,5.43,22.87,Low
+H0104,Sri Ramachandra Hospital,Multi Specialty,Visakhapatnam,Mizoram,327,19553434.0,59796.43,44155.5,9,2.75,22.33,Low
+H0150,Apollo Hospitals,Government,Ballia,Manipur,338,19508909.0,57718.67,47774.31,12,3.55,22.18,Low
+H0006,Manipal Hospital,Government,Gopalpur,Karnataka,361,19501546.0,54020.9,45540.64,17,4.71,21.73,Low
+H0119,Global Hospital,Private,Visakhapatnam,Tamil Nadu,336,19451636.0,57891.77,47858.55,19,5.65,23.71,Low
+H0147,AIIMS,Private,Bikaner,Tripura,334,19442338.0,58210.59,48897.45,13,3.89,22.59,Low
+H0080,Global Hospital,Private,Medininagar,Jharkhand,334,19424170.0,58156.2,48901.49,15,4.49,22.99,Low
+H0016,Apollo Hospitals,Teaching,Allahabad,Uttarakhand,343,19416337.0,56607.4,47933.61,15,4.37,22.38,Low
+H0137,Medanta,Private,Gudivada,Arunachal Pradesh,335,19404793.0,57924.76,49426.9,17,5.07,23.32,Low
+H0097,MIOT International,Multi Specialty,Vadodara,Telangana,330,19400308.0,58788.81,48370.18,14,4.24,23.03,Low
+H0091,Ruby Hall Clinic,Teaching,Raurkela Industrial Township,Nagaland,343,19377667.0,56494.66,46874.55,17,4.96,22.75,Low
+H0035,Global Hospital,Private,Ujjain,Jharkhand,335,19333349.0,57711.49,46841.39,8,2.39,21.37,Low
+H0236,Yashoda Hospital,Private,Bharatpur,Haryana,329,19295232.0,58648.12,49098.42,12,3.65,22.57,Low
+H0294,Aster Medcity,Private,Kamarhati,Assam,307,19289224.0,62831.35,53938.47,12,3.91,24.18,Low
+H0169,Fortis Hospital,Private,Saharsa,Gujarat,347,19278197.0,55556.76,45765.79,12,3.46,21.38,Low
+H0159,AIIMS,Multi Specialty,Hubli–Dharwad,Andhra Pradesh,358,19270565.0,53828.39,39189.71,19,5.31,22.09,Low
+H0152,Sri Ramachandra Hospital,Private,Arrah,Odisha,308,19266304.0,62552.94,55234.85,11,3.57,23.85,Low
+H0260,SRM Medical College Hospital,Private,Buxar,West Bengal,311,19257899.0,61922.5,46371.25,11,3.54,23.61,Low
+H0074,Apollo Hospitals,Teaching,Bhimavaram,Meghalaya,327,19249751.0,58867.74,51486.76,19,5.81,24.16,Low
+H0062,Aster Medcity,Teaching,Nashik,Karnataka,338,19245558.0,56939.52,47266.2,14,4.14,22.33,Low
+H0162,Global Hospital,Government,Mehsana,Rajasthan,329,19234935.0,58464.85,44183.44,17,5.17,23.57,Low
+H0262,Global Hospital,Private,Ulhasnagar,Jharkhand,334,19231306.0,57578.76,48275.17,13,3.89,22.37,Low
+H0098,SRM Medical College Hospital,Multi Specialty,Karawal Nagar,Uttarakhand,328,19214185.0,58579.83,45463.04,17,5.18,23.62,Low
+H0255,MIOT International,Teaching,Bhalswa Jahangir Pur,Karnataka,330,19193019.0,58160.66,47525.08,17,5.15,23.45,Low
+H0200,Manipal Hospital,Teaching,Kolhapur,Sikkim,349,19125963.0,54802.19,44696.91,15,4.3,21.71,Low
+H0184,Ruby Hall Clinic,Teaching,Hospet,Karnataka,356,19083442.0,53605.17,46012.94,10,2.81,20.26,Low
+H0231,MIOT International,Multi Specialty,Karnal,Arunachal Pradesh,304,19079187.0,62760.48,50618.0,14,4.61,24.64,Low
+H0017,SRM Medical College Hospital,Government,Rajahmundry,Maharashtra,336,19034106.0,56649.13,47601.56,21,6.25,23.71,Low
+H0193,Manipal Hospital,Teaching,Gwalior,Mizoram,374,19033840.0,50892.62,43549.96,19,5.08,20.92,Low
+H0055,Manipal Hospital,Teaching,Ambala,Maharashtra,332,19032153.0,57325.76,49447.14,16,4.82,22.94,Low
+H0111,MIOT International,Multi Specialty,Kirari Suleman Nagar,Meghalaya,340,18982772.0,55831.68,42672.02,14,4.12,21.94,Low
+H0003,Narayana Health,Teaching,Darbhanga,Gujarat,324,18973517.0,58560.24,37874.99,26,8.02,25.6,Low
+H0253,Kauvery Hospital,Multi Specialty,Farrukhabad,Madhya Pradesh,327,18951200.0,57954.74,47526.82,15,4.59,22.99,Low
+H0066,Aster Medcity,Private,Yamunanagar,Nagaland,352,18924424.0,53762.57,45258.8,11,3.13,20.54,Low
+H0130,Yashoda Hospital,Teaching,Guntur,Bihar,324,18924414.0,58408.69,48614.63,12,3.7,22.52,Low
+H0084,Aster Medcity,Multi Specialty,Kishanganj,Telangana,333,18910072.0,56787.0,45334.98,15,4.5,22.53,Low
+H0054,SRM Medical College Hospital,Multi Specialty,Etawah,Sikkim,358,18874913.0,52723.22,44388.88,21,5.87,22.1,Low
+H0154,Apollo Hospitals,Private,Proddatur,Andhra Pradesh,358,18815894.0,52558.36,43482.57,23,6.42,22.43,Low
+H0013,Ruby Hall Clinic,Teaching,Karawal Nagar,Manipur,353,18789618.0,53228.38,44711.34,11,3.12,20.35,Low
+H0014,Global Hospital,Government,Rewa,Nagaland,321,18772291.0,58480.66,47453.06,11,3.43,22.36,Low
+H0192,Kauvery Hospital,Multi Specialty,New Delhi,Haryana,351,18735494.0,53377.48,45469.01,8,2.28,19.81,Low
+H0173,Aster Medcity,Teaching,Ichalkaranji,Arunachal Pradesh,322,18712940.0,58114.72,48576.66,11,3.42,22.23,Low
+H0220,Manipal Hospital,Multi Specialty,Bongaigaon,Madhya Pradesh,354,18701629.0,52829.46,46278.65,14,3.95,20.79,Low
+H0252,Ruby Hall Clinic,Multi Specialty,Surendranagar Dudhrej,Assam,343,18631288.0,54318.62,45529.53,14,4.08,21.39,Low
+H0021,CMC Vellore,Multi Specialty,Vijayawada,Mizoram,335,18630262.0,55612.72,42512.56,19,5.67,22.95,Low
+H0263,Medanta,Multi Specialty,Howrah,Himachal Pradesh,338,18581609.0,54975.17,45624.8,13,3.85,21.46,Low
+H0105,Manipal Hospital,Government,Jorhat,Telangana,363,18555099.0,51115.98,42631.94,19,5.23,21.1,Low
+H0001,Aster Medcity,Government,Etawah,Arunachal Pradesh,350,18540605.0,52973.16,44625.13,13,3.71,20.67,Low
+H0244,Sri Ramachandra Hospital,Private,Jalandhar,Uttar Pradesh,343,18518998.0,53991.25,45986.27,17,4.96,21.9,Low
+H0063,Sri Ramachandra Hospital,Government,Dehradun,Arunachal Pradesh,398,18496976.0,46474.81,38639.02,16,4.02,18.67,Low
+H0202,Medanta,Government,Unnao,Maharashtra,353,18487811.0,52373.4,44439.93,13,3.68,20.45,Low
+H0059,Medanta,Private,Bhalswa Jahangir Pur,Arunachal Pradesh,280,18434051.0,65835.9,48242.85,9,3.21,24.71,Low
+H0298,CMC Vellore,Private,Jaunpur,Andhra Pradesh,336,18414086.0,54803.83,46887.33,6,1.79,19.96,Low
+H0020,Apollo Hospitals,Multi Specialty,Chennai,Himachal Pradesh,360,18410706.0,51140.85,42690.44,21,5.83,21.53,Low
+H0082,Medanta,Private,Begusarai,Tripura,328,18362404.0,55982.94,47245.51,17,5.18,22.73,Low
+H0251,MIOT International,Teaching,Pondicherry,Telangana,337,18348718.0,54447.23,46069.23,16,4.75,21.91,Low
+H0034,Kauvery Hospital,Private,Malda,West Bengal,347,18333473.0,52834.22,44936.1,13,3.75,20.66,Low
+H0129,Manipal Hospital,Multi Specialty,Silchar,Sikkim,363,18315043.0,50454.66,43098.8,13,3.58,19.72,Low
+H0038,Sri Ramachandra Hospital,Multi Specialty,Bhusawal,Tamil Nadu,295,18300864.0,62036.83,50517.92,13,4.41,24.26,Low
+H0235,Ruby Hall Clinic,Government,Dhanbad,Uttarakhand,304,18256442.0,60054.09,50555.85,12,3.95,23.26,Low
+H0177,SRM Medical College Hospital,Government,Tirunelveli,Gujarat,367,18242377.0,49706.75,38616.38,21,5.72,20.97,Low
+H0218,Kauvery Hospital,Multi Specialty,Nanded,Meghalaya,352,18235046.0,51804.11,41336.61,20,5.68,21.65,Low
+H0108,Sri Ramachandra Hospital,Multi Specialty,Belgaum,Nagaland,310,18212479.0,58749.93,50010.97,10,3.23,22.31,Low
+H0230,AIIMS,Private,South Dumdum,Madhya Pradesh,305,18211184.0,59708.8,51044.8,15,4.92,23.82,Low
+H0036,Aster Medcity,Teaching,Kochi,Tripura,330,18209731.0,55181.0,46097.3,11,3.33,21.16,Low
+H0144,Apollo Hospitals,Private,Kulti,Madhya Pradesh,364,18201365.0,50003.75,42234.97,18,4.95,20.53,Low
+H0047,Aster Medcity,Government,Karawal Nagar,Sikkim,355,18170714.0,51185.11,42756.27,21,5.92,21.61,Low
+H0277,Narayana Health,Private,Kirari Suleman Nagar,Rajasthan,323,18166717.0,56243.71,47898.05,14,4.33,22.22,Low
+H0243,Yashoda Hospital,Government,Thoothukudi,Odisha,354,18154571.0,51284.1,37151.16,18,5.08,21.06,Low
+H0049,Yashoda Hospital,Government,Hosur,Uttar Pradesh,344,18079371.0,52556.31,45006.14,14,4.07,20.78,Low
+H0155,SRM Medical College Hospital,Teaching,Medininagar,Bihar,305,18000774.0,59018.93,49769.19,16,5.25,23.82,Low
+H0215,Ruby Hall Clinic,Private,Kanpur,Meghalaya,336,17956521.0,53442.03,45232.31,13,3.87,20.95,Low
+H0233,Aster Medcity,Government,Pondicherry,Arunachal Pradesh,303,17944197.0,59221.77,40199.45,12,3.96,22.98,Low
+H0121,Manipal Hospital,Multi Specialty,Salem,Assam,292,17924172.0,61384.15,48093.45,8,2.74,22.87,Low
+H0005,Ruby Hall Clinic,Government,Ulhasnagar,Goa,321,17819887.0,55513.67,41498.8,16,4.98,22.43,Low
+H0004,Apollo Hospitals,Government,Cuttack,Manipur,337,17815186.0,52864.05,39409.86,16,4.75,21.37,Low
+H0164,Fortis Hospital,Multi Specialty,Noida,Chhattisgarh,308,17813944.0,57837.48,47640.52,17,5.52,23.6,Low
+H0148,Yashoda Hospital,Multi Specialty,Nagaon,Sikkim,345,17774874.0,51521.37,43886.02,20,5.8,21.64,Low
+H0106,CMC Vellore,Teaching,Raipur,Odisha,350,17715736.0,50616.39,43225.64,19,5.43,21.07,Low
+H0171,Aster Medcity,Private,Ajmer,Karnataka,336,17708517.0,52703.92,44543.62,16,4.76,21.32,Low
+H0015,Fortis Hospital,Private,Durgapur,West Bengal,328,17667605.0,53864.65,42644.3,18,5.49,22.22,Low
+H0083,Sri Ramachandra Hospital,Teaching,Saharsa,Assam,325,17617971.0,54209.14,45809.23,15,4.62,21.73,Low
+H0266,Global Hospital,Multi Specialty,Gopalpur,Tripura,326,17555502.0,53851.23,45955.8,17,5.21,22.02,Low
+H0264,SRM Medical College Hospital,Government,Lucknow,West Bengal,300,17543475.0,58478.25,49573.0,14,4.67,23.23,Low
+H0182,CMC Vellore,Government,Rajahmundry,Goa,323,17496826.0,54169.74,43269.8,11,3.41,20.87,Low
+H0275,Kauvery Hospital,Multi Specialty,Jodhpur,Goa,334,17475660.0,52322.34,44631.51,21,6.29,22.26,Low
+H0142,Kauvery Hospital,Government,Parbhani,Uttar Pradesh,311,17393154.0,55926.54,44441.52,17,5.47,22.91,Low
+H0089,Kauvery Hospital,Private,Gandhidham,Nagaland,328,17372605.0,52965.26,44080.34,10,3.05,20.21,Low
+H0186,CMC Vellore,Private,Ramgarh,Odisha,327,17356843.0,53079.03,44208.39,11,3.36,20.47,Low
+H0010,CMC Vellore,Teaching,Bikaner,Tripura,328,17272737.0,52660.78,44254.79,16,4.88,21.39,Low
+H0268,MIOT International,Multi Specialty,Ballia,Bihar,330,17097989.0,51812.09,43452.63,16,4.85,21.08,Low
+H0278,Narayana Health,Government,Rourkela,Andhra Pradesh,337,17083401.0,50692.58,43181.81,10,2.97,19.38,Low
+H0138,Kauvery Hospital,Private,Asansol,Punjab,341,17076583.0,50077.96,42661.68,13,3.81,19.76,Low
+H0273,Apollo Hospitals,Private,Jamshedpur,Sikkim,320,17061715.0,53317.86,40072.06,12,3.75,20.82,Low
+H0238,Kauvery Hospital,Private,Navi Mumbai,Arunachal Pradesh,322,17058713.0,52977.37,44517.0,14,4.35,21.12,Low
+H0064,Apollo Hospitals,Private,Gandhidham,Odisha,331,16973544.0,51279.59,43972.1,11,3.32,19.82,Low
+H0204,Global Hospital,Government,Shimoga,Tripura,360,16898622.0,46940.62,39035.43,14,3.89,18.74,Low
+H0197,SRM Medical College Hospital,Multi Specialty,Nangloi Jat,Uttar Pradesh,322,16841847.0,52303.87,43542.63,14,4.35,20.89,Low
+H0044,Manipal Hospital,Government,Alwar,Punjab,311,16831389.0,54120.22,46350.73,12,3.86,21.17,Low
+H0209,CMC Vellore,Multi Specialty,Guwahati,Himachal Pradesh,309,16765161.0,54256.18,44888.45,17,5.5,22.37,Low
+H0265,Medanta,Multi Specialty,Ballia,West Bengal,346,16721003.0,48326.6,38590.84,15,4.34,19.53,Low
+H0276,Medanta,Multi Specialty,Gandhinagar,Nagaland,330,16717738.0,50659.81,37866.35,12,3.64,19.84,Low
+H0143,SRM Medical College Hospital,Teaching,Bidhannagar,Assam,337,16703279.0,49564.63,42274.56,16,4.75,20.24,Low
+H0141,Sri Ramachandra Hospital,Government,Ghaziabad,Manipur,321,16701264.0,52028.86,44110.53,11,3.43,20.16,Low
+H0039,CMC Vellore,Teaching,Bettiah,West Bengal,330,16616258.0,50352.3,42157.85,17,5.15,20.79,Low
+H0109,Fortis Hospital,Government,Chapra,Uttar Pradesh,325,16575696.0,51002.14,42246.98,15,4.62,20.64,Low
+H0075,Manipal Hospital,Private,Eluru,Gujarat,322,16558999.0,51425.46,43141.25,14,4.35,20.59,Low
+H0077,MIOT International,Teaching,Mirzapur,Tripura,339,16453947.0,48536.72,40620.05,10,2.95,18.63,Low
+H0023,Apollo Hospitals,Teaching,Hyderabad,Kerala,328,16352259.0,49854.45,41884.8,17,5.18,20.64,Low
+H0012,Fortis Hospital,Government,Darbhanga,Tamil Nadu,374,16292725.0,43563.44,35778.85,23,6.15,19.17,Low
+H0239,Sri Ramachandra Hospital,Multi Specialty,Kharagpur,Karnataka,306,16278523.0,53197.79,46742.91,7,2.29,19.76,Low
+H0101,Medanta,Government,Jhansi,Maharashtra,352,16169352.0,45935.66,40045.76,23,6.53,20.25,Low
+H0122,Apollo Hospitals,Teaching,Dhule,Bihar,319,16161483.0,50662.96,42518.4,12,3.76,19.92,Low
+H0117,Sri Ramachandra Hospital,Government,Tiruchirappalli,Chhattisgarh,292,16080920.0,55071.64,44114.64,16,5.48,22.63,Low
+H0175,Sri Ramachandra Hospital,Teaching,Khammam,Andhra Pradesh,342,16061681.0,46963.98,39419.91,17,4.97,19.51,Low
+H0212,Yashoda Hospital,Government,Mirzapur,Manipur,316,16006966.0,50654.96,42997.25,12,3.8,19.95,Low
+H0254,Apollo Hospitals,Government,Kolkata,Andhra Pradesh,338,15866746.0,46943.04,39326.94,12,3.55,18.5,Low
+H0292,MIOT International,Government,South Dumdum,Meghalaya,321,15836825.0,49335.9,41844.02,13,4.05,19.67,Low
+H0179,Ruby Hall Clinic,Government,Muzaffarnagar,Goa,345,15816226.0,45844.13,40113.84,12,3.48,18.08,Low
+H0107,Global Hospital,Teaching,Sultan Pur Majra,Goa,310,15613017.0,50364.57,39254.85,16,5.16,20.8,Low
+H0158,AIIMS,Multi Specialty,Navi Mumbai,Haryana,321,15519074.0,48346.02,40695.29,14,4.36,19.55,Low
+H0030,Kauvery Hospital,Private,Amravati,Himachal Pradesh,343,15439322.0,45012.6,37437.35,16,4.66,18.62,Low
+H0127,CMC Vellore,Multi Specialty,Aizawl,Tamil Nadu,343,15235236.0,44417.6,36716.35,17,4.96,18.63,Low
+H0187,Yashoda Hospital,Private,Kumbakonam,Arunachal Pradesh,329,15189758.0,46169.48,38298.67,8,2.43,17.46,Low
+H0167,Aster Medcity,Government,Amritsar,Sikkim,339,14528273.0,42856.26,35296.4,24,7.08,19.58,Low
+H0250,Global Hospital,Private,Bhilai,Gujarat,295,14349283.0,48641.64,42320.21,9,3.05,18.73,Low
+H0161,Ruby Hall Clinic,Government,Nagpur,Manipur,332,13015769.0,39204.12,33667.87,13,3.92,16.12,Low
